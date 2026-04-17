@@ -1,0 +1,18 @@
+print("=" * 40)
+print("   Welcome to the Personal Intro App!")
+print("=" * 40)
+print()
+
+name = input("What is your name? ")
+age = input("How old are you? ")
+hobby = input("What is your favorite hobby? ")
+city = input("Which city are you from? ")
+dream = input("What is your dream job? ")
+
+print()
+print("=" * 40)
+print(f"🎉 Welcome {name}!")
+print(f"You are {age} years old and love {hobby}.")
+print(f"You're from {city} and dream of becoming a {dream}.")
+print("We're glad to have you here!")
+print("=" * 40)
